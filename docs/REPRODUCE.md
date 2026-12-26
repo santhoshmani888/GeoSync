@@ -41,3 +41,64 @@ non-bilabial inputs using a shared audio stream.
 
 Reproduction starts from prepared image sequences and audio.
 Raw video preprocessing is outside this validation.
+
+## Mesh PLRS inference validation
+
+The consolidated dense PLRS evaluator was validated through
+fresh CPU inference on macOS against archived experimental
+measurements.
+
+### Configuration
+
+- Python 3.11.18
+- PyTorch 2.5.1
+- Mesh encoder depth 10
+- Audio encoder depth 10
+- Temporal stride 1
+- Evaluation window 5 frames
+- Evaluation frame rate 30 FPS
+
+### Numerical regression
+
+| Condition | Windows | Maximum absolute error |
+|---|---:|---:|
+| Ground truth | 4298 | 0.0 |
+| Closure intervention | 4298 | 0.0 |
+| Matched control | 4298 | 0.0 |
+| Total | 12894 | 0.0 |
+
+### Reproduced findings
+
+| Measurement | Result |
+|---|---:|
+| Accepted dense wins | 34/35 |
+| Strict dense wins | 20/20 |
+| Accepted phase reversals | 10/35 |
+| Strict phase reversals | 5/20 |
+
+Strict reversal cases were C04, C06, C08, C12 and C21.
+
+All pair-level preference and reversal classifications
+agreed with the archived experiment.
+
+### Reproduction command
+
+```sh
+conda activate geosync-reward
+python checks/validate_plrs.py --root "$PRIVATE_ROOT"
+
+
+## 3. Commit and push
+
+```bash
+git add checks/validate_plrs.py docs/REPRODUCE.md
+
+git diff --cached --stat
+
+git commit -m "Validate dense PLRS inference across 12,894 windows and reproduce temporal preference reversals"
+
+git push
+The validation starts from prepared mesh sequences, matched
+audio and the upstream PLRS checkpoint. Dataset acquisition,
+raw preprocessing and independent installation remain
+separate validation tasks.
