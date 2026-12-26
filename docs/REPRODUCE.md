@@ -83,22 +83,19 @@ agreed with the archived experiment.
 
 ### Reproduction command
 
+Set PRIVATE_ROOT to the external research directory
+containing the prepared mesh sequences, audio and PLRS checkpoint.
+
 ```sh
 conda activate geosync-reward
 python checks/validate_plrs.py --root "$PRIVATE_ROOT"
+Validation scope
+The validation starts from prepared mesh sequences,
+matched audio and the upstream PLRS checkpoint.
 
+All 12,894 recorded window scores were reproduced
+with zero numerical discrepancy on macOS CPU.
 
-## 3. Commit and push
-
-```bash
-git add checks/validate_plrs.py docs/REPRODUCE.md
-
-git diff --cached --stat
-
-git commit -m "Validate dense PLRS inference across 12,894 windows and reproduce temporal preference reversals"
-
-git push
-The validation starts from prepared mesh sequences, matched
-audio and the upstream PLRS checkpoint. Dataset acquisition,
-raw preprocessing and independent installation remain
-separate validation tasks.
+Dataset acquisition, raw preprocessing and fresh
+installation of model dependencies remain separate
+validation tasks.
