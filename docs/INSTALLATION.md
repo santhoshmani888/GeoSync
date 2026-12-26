@@ -36,6 +36,6 @@ make figures
 | rgb.yml | SyncNet inference on prepared crops |
 | latent.yml | OpenCV rendering and frozen LTX-2 decoder |
 
-The five recipes use separate names ending in -check. They reconstruct selected direct dependencies from an installed package inventory. It contained no channel provenance, platform builds, hashes or install history. Conda-forge and pip are proposed sources. Exact packages may be unavailable for a given platform. These are candidate recipes, not validated locks. Clean Conda solves and GPU builds are pending. The original Python 3.14 exploratory venv is outside the supported workflow.
+The five recipes use separate names ending in -check. They reconstruct selected direct dependencies from an installed package inventory. It contained no channel provenance, platform builds, hashes or install history. Conda-forge and pip are proposed sources. Exact packages may be unavailable for a given platform. These are candidate recipes, not validated locks. The replay environment was successfully installed and tested from a fresh clone on macOS. Fresh model environment installations and GPU builds remain pending. The original Python 3.14 exploratory venv is outside the supported workflow.
 
 If a solve fails, preserve the working installation. Record the failed package, platform and solver output privately, then test changes in a copy of the recipe. Do not upgrade the PLRS stack to match RGB. Use [dataset instructions](DATASETS.md) before model runs.

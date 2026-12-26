@@ -21,3 +21,10 @@ verify-assets:
 
 verify-environment:
 	$(PYTHON) scripts/verify_environment.py "$(PROFILE)"
+
+.PHONY: demo test-demo
+demo:
+	$(MAKE) -C examples/temporal_sampling demo
+
+test-demo:
+	$(MAKE) -C examples/temporal_sampling test

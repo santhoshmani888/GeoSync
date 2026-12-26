@@ -8,7 +8,7 @@ The tested path starts from saved numerical outputs. Input files are read-only b
 
 ## Optional model experiment
 
-The archived experiments/latent/geosync_batch_latent.py implements the mesh render and frozen decoder probe. The replay environment intentionally does not install its dependencies. Use a separate environment with NumPy, opencv-python, PyTorch and a Diffusers version exporting AutoencoderKLLTX2Video. The exact original environment is pending capture. The CLI help was checked. No model run has been reproduced here.
+The archived experiments/latent/geosync_batch_latent.py implements the mesh render and frozen decoder probe. The replay environment intentionally does not install its dependencies. Use a separate environment with NumPy, opencv-python, PyTorch and a Diffusers version exporting AutoencoderKLLTX2Video. The original installed dependency versions were captured and a candidate environment is provided in environments/latent.yml. The CLI help was checked. Frozen decoder inference has not yet been independently repeated.
 
 From a private work directory containing mesh_faces.npy, mouth_indices.npy, geosync_batch/{closure_audit.json,counterfactual_manifest.json,cases/{closure,ground_truth}/CLIP.npy} and a compatible local VAE directory, set SCRIPT to the absolute path to this file. Use fresh output paths.
 
