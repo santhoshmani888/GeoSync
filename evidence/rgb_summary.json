@@ -1,0 +1,43 @@
+{
+  "video_frames": 126,
+  "changed_frames": [
+    98,
+    99
+  ],
+  "valid_windows": 117,
+  "affected_windows": 6,
+  "audio_shift_frames": 3,
+  "audio_shift_ms": 120,
+  "gt_zero_shift_distance": 17.752578735351562,
+  "gt_best_shift_distance": 6.554295539855957,
+  "mean_global_drop": 0.1860109567642212,
+  "mean_local_drop": 3.627214193344116,
+  "max_outside_abs_drop": 0.0,
+  "sparse_phases": [
+    {
+      "phase": 0,
+      "mean_drop": 0.09133699536323547,
+      "affected_windows": 1
+    },
+    {
+      "phase": 1,
+      "mean_drop": 0.2702900171279907,
+      "affected_windows": 1
+    },
+    {
+      "phase": 2,
+      "mean_drop": 0.25114211440086365,
+      "affected_windows": 1
+    },
+    {
+      "phase": 3,
+      "mean_drop": 0.12483825534582138,
+      "affected_windows": 1
+    },
+    {
+      "phase": 4,
+      "mean_drop": 0.20862239599227905,
+      "affected_windows": 2
+    }
+  ]
+}
