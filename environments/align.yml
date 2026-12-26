@@ -1,0 +1,7 @@
+name: geosync-align-check
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14.11
+  - montreal-forced-aligner=3.3.10
+  - ffmpeg=8.1.2

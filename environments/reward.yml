@@ -1,0 +1,19 @@
+name: geosync-reward-check
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.18
+  - pip
+  - pip:
+      - torch==2.5.1
+      - torchvision==0.20.1
+      - torchaudio==2.5.1
+      - timm==0.4.12
+      - numpy==1.26.4
+      - scipy==1.17.1
+      - trimesh==5.2.5
+      - librosa==0.11.0
+      - soundfile==0.14.0
+      - einops==0.6.1
+      - tensorboardx==2.6.5
+      - tqdm==4.70.2

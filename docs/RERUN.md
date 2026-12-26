@@ -19,7 +19,7 @@ Use a fresh private working directory. The mesh scripts run at top level and may
 
 ```sh
 python "$G/experiments/mesh/prepare_batch.py"
-mfa align geosync_batch/corpus english_us_mfa english_mfa geosync_batch/aligned
+conda run -n geosync-align mfa align geosync_batch/corpus english_us_mfa english_mfa geosync_batch/aligned
 python "$G/experiments/mesh/generate_batch.py"
 python "$G/experiments/mesh/audit_closure.py"
 python "$G/experiments/mesh/generate_matched_controls.py"

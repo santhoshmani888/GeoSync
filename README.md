@@ -76,6 +76,8 @@ Mean recovery rose from **62.77% to 65.67%**. The paired improvement was **+2.90
 
 ## Reproduce the analysis
 
+[Environment setup](docs/INSTALLATION.md) · [Dataset access](docs/DATASETS.md) · [Usage restrictions](docs/LICENSING.md) · [Experiment guide](docs/EXPERIMENTS.md)
+
 From the repository root, use Python 3.12. These commands replay saved numerical evidence with the standard library. No model downloads or GPU are required.
 
 ```sh

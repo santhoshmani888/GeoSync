@@ -1,0 +1,9 @@
+name: geosync-replay-check
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.16
+  - pip
+  - pip:
+      - numpy==2.3.5
+      - matplotlib==3.10.8
