@@ -83,19 +83,19 @@ agreed with the archived experiment.
 
 ### Reproduction command
 
-Set PRIVATE_ROOT to the external research directory
-containing the prepared mesh sequences, audio and PLRS checkpoint.
+Set PRIVATE_ROOT to the external research directory containing
+the prepared mesh sequences, audio and PLRS checkpoint.
 
 ```sh
 conda activate geosync-reward
 python checks/validate_plrs.py --root "$PRIVATE_ROOT"
-Validation scope
-The validation starts from prepared mesh sequences,
-matched audio and the upstream PLRS checkpoint.
+```
 
-All 12,894 recorded window scores were reproduced
-with zero numerical discrepancy on macOS CPU.
+### Validation scope
 
-Dataset acquisition, raw preprocessing and fresh
-installation of model dependencies remain separate
-validation tasks.
+All 12,894 recorded PLRS window scores were reproduced
+with zero numerical discrepancy using macOS CPU inference.
+
+Validation starts from prepared mesh sequences and matched audio.
+Raw preprocessing and fresh installation of model dependencies
+remain separate validation tasks.
