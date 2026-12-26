@@ -19,3 +19,25 @@ python "$SCRIPT" evaluate --family gradient --fractions 0.25,0.5 --pairs rerun/p
 ```
 
 This snapshot excludes upstream preprocessing, private recordings, topology, model weights and original inference environments. Obtain any required inputs under their respective terms. Model references include VOCASET (Cudeiro et al., CVPR 2019), Perceptual Lip Readability Score (Lee et al., 2025), [SyncNet](https://github.com/joonson/syncnet_python), [MFA](https://montreal-forced-aligner.readthedocs.io/) and [LTX-2](https://github.com/Lightricks/LTX-2).
+
+## RGB inference validation
+
+The consolidated SyncNet implementation was validated against
+the original pilot measurements using CPU inference on macOS.
+
+| Check | Result |
+|---|---|
+| Original calibration | +3 frames |
+| Clean-region calibration | +3 frames |
+| Evaluator frame rate | 25 FPS |
+| Audio offset | +120 ms |
+| Controlled conditions | 3 |
+| Evaluated offset comparisons | 12/12 matched |
+| Dense bilabial reward trace | Matched |
+| Absolute comparison tolerance | 1e-4 |
+
+The validation covers the original, bilabial, sham and
+non-bilabial inputs using a shared audio stream.
+
+Reproduction starts from prepared image sequences and audio.
+Raw video preprocessing is outside this validation.
